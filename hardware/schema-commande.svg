@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" width="1600" height="1100">
+  <style>text{font-family:Arial,sans-serif;font-size:18px;fill:#000}.wire{stroke:#000;stroke-width:2;fill:none}.box{stroke:#000;stroke-width:2;fill:#fff}.title{font-size:26px;font-weight:bold}.label{font-size:20px;font-weight:bold}</style>
+  <rect x="0" y="0" width="1600" height="1100" fill="#ffffff"/>
+  <text x="800" y="45" text-anchor="middle" class="title">Schéma de commande — Smart Energy Box 12 V</text>
+  <!-- ESP32 central -->
+  <rect x="650" y="150" width="300" height="600" class="box"/>
+  <text x="800" y="180" text-anchor="middle" class="label">ESP32-DEVKIT</text>
+  <text x="665" y="225">GPIO34</text>
+  <text x="665" y="275">GPIO35</text>
+  <text x="665" y="325">GPIO32</text>
+  <text x="665" y="375">GPIO33</text>
+  <text x="665" y="425">GPIO27</text>
+  <text x="665" y="475">GPIO26</text>
+  <text x="665" y="525">GPIO25</text>
+  <text x="935" y="225" text-anchor="end">GPIO23</text>
+  <text x="935" y="275" text-anchor="end">GPIO22</text>
+  <text x="935" y="325" text-anchor="end">GPIO21</text>
+  <text x="935" y="375" text-anchor="end">GPIO19</text>
+  <text x="935" y="425" text-anchor="end">GPIO18</text>
+  <text x="935" y="475" text-anchor="end">GPIO5</text>
+  <text x="935" y="525" text-anchor="end">GPIO17</text>
+  <text x="935" y="575" text-anchor="end">GPIO16</text>
+  <text x="780" y="735" text-anchor="middle">5V</text>
+  <text x="900" y="735" text-anchor="middle">GND</text>
+  <!-- Capteurs à gauche -->
+  <rect x="80" y="200" width="300" height="70" class="box"/>
+  <text x="230" y="230" text-anchor="middle" class="label">CAP-TENSION-0-25V</text>
+  <text x="230" y="255" text-anchor="middle">OUT / VCC / GND</text>
+  <rect x="80" y="290" width="300" height="70" class="box"/>
+  <text x="230" y="320" text-anchor="middle" class="label">ACS712-20A — pièce 1</text>
+  <text x="230" y="345" text-anchor="middle">OUT1 / VCC1 / GND1</text>
+  <rect x="80" y="380" width="300" height="70" class="box"/>
+  <text x="230" y="410" text-anchor="middle" class="label">ACS712-20A — pièce 2</text>
+  <text x="230" y="435" text-anchor="middle">OUT2 / VCC2 / GND2</text>
+  <rect x="80" y="470" width="300" height="70" class="box"/>
+  <text x="230" y="500" text-anchor="middle" class="label">ACS712-20A — pièce 3</text>
+  <text x="230" y="525" text-anchor="middle">OUT3 / VCC3 / GND3</text>
+  <rect x="80" y="560" width="300" height="70" class="box"/>
+  <text x="230" y="590" text-anchor="middle" class="label">HC-SR501 — pièce 1</text>
+  <text x="230" y="615" text-anchor="middle">OUT1 / VCC1 / GND1</text>
+  <rect x="80" y="650" width="300" height="70" class="box"/>
+  <text x="230" y="680" text-anchor="middle" class="label">HC-SR501 — pièce 2</text>
+  <text x="230" y="705" text-anchor="middle">OUT2 / VCC2 / GND2</text>
+  <rect x="80" y="740" width="300" height="70" class="box"/>
+  <text x="230" y="770" text-anchor="middle" class="label">HC-SR501 — pièce 3</text>
+  <text x="230" y="795" text-anchor="middle">OUT3 / VCC3 / GND3</text>
+  <!-- Fils des capteurs vers l’ESP32 -->
+  <path class="wire" d="M380 235 L650 225"/>
+  <text x="515" y="220" text-anchor="middle">OUT → GPIO34</text>
+  <path class="wire" d="M380 325 L650 275"/>
+  <text x="515" y="290" text-anchor="middle">OUT1 → GPIO35</text>
+  <path class="wire" d="M380 415 L650 325"/>
+  <text x="515" y="360" text-anchor="middle">OUT2 → GPIO32</text>
+  <path class="wire" d="M380 505 L650 375"/>
+  <text x="515" y="430" text-anchor="middle">OUT3 → GPIO33</text>
+  <path class="wire" d="M380 595 L650 425"/>
+  <text x="515" y="500" text-anchor="middle">OUT1 → GPIO27</text>
+  <path class="wire" d="M380 685 L650 475"/>
+  <text x="515" y="570" text-anchor="middle">OUT2 → GPIO26</text>
+  <path class="wire" d="M380 775 L650 525"/>
+  <text x="515" y="640" text-anchor="middle">OUT3 → GPIO25</text>
+  <!-- Module relais 8 canaux à droite -->
+  <rect x="1200" y="150" width="300" height="600" class="box"/>
+  <text x="1350" y="180" text-anchor="middle" class="label">RELAIS-8-CANALS-5V</text>
+  <text x="1215" y="225">IN1</text>
+  <text x="1215" y="275">IN2</text>
+  <text x="1215" y="325">IN3</text>
+  <text x="1215" y="375">IN4</text>
+  <text x="1215" y="425">IN5</text>
+  <text x="1215" y="475">IN6</text>
+  <text x="1215" y="525">IN7</text>
+  <text x="1215" y="575">IN8</text>
+  <path class="wire" d="M950 225 H1200"/>
+  <text x="1075" y="215" text-anchor="middle">GPIO23 → IN1</text>
+  <path class="wire" d="M950 275 H1200"/>
+  <text x="1075" y="265" text-anchor="middle">GPIO22 → IN2</text>
+  <path class="wire" d="M950 325 H1200"/>
+  <text x="1075" y="315" text-anchor="middle">GPIO21 → IN3</text>
+  <path class="wire" d="M950 375 H1200"/>
+  <text x="1075" y="365" text-anchor="middle">GPIO19 → IN4</text>
+  <path class="wire" d="M950 425 H1200"/>
+  <text x="1075" y="415" text-anchor="middle">GPIO18 → IN5</text>
+  <path class="wire" d="M950 475 H1200"/>
+  <text x="1075" y="465" text-anchor="middle">GPIO5 → IN6</text>
+  <path class="wire" d="M950 525 H1200"/>
+  <text x="1075" y="515" text-anchor="middle">GPIO17 → IN7</text>
+  <path class="wire" d="M950 575 H1200"/>
+  <text x="1075" y="565" text-anchor="middle">GPIO16 → IN8 — réserve</text>
+  <!-- Alimentations 12 V, LM2596, 5 V et GND -->
+  <rect x="100" y="820" width="260" height="70" class="box"/>
+  <text x="230" y="850" text-anchor="middle" class="label">ALIM-12V-5A</text>
+  <text x="230" y="875" text-anchor="middle">12 V — V+ / V-</text>
+  <rect x="650" y="820" width="300" height="70" class="box"/>
+  <text x="800" y="850" text-anchor="middle" class="label">LM2596</text>
+  <text x="800" y="875" text-anchor="middle">IN+ / IN- / OUT+ / OUT-</text>
+  <path class="wire" d="M360 845 H650"/>
+  <text x="505" y="835" text-anchor="middle">V+ → IN+</text>
+  <path class="wire" d="M360 865 H650"/>
+  <text x="505" y="885" text-anchor="middle">V- → IN-</text>
+  <path class="wire" d="M780 820 V800"/>
+  <text x="800" y="810">OUT+ → 5V_LOGIQUE</text>
+  <path class="wire" d="M850 890 V930"/>
+  <text x="870" y="915">OUT- → GND</text>
+  <path class="wire" d="M650 800 H1450"/>
+  <text x="660" y="790">5V_LOGIQUE</text>
+  <path class="wire" d="M650 930 H1450"/>
+  <text x="660" y="920">GND</text>
+  <path class="wire" d="M780 750 V800"/>
+  <text x="800" y="770">5V_LOGIQUE → 5V</text>
+  <path class="wire" d="M900 750 H1000 V930"/>
+  <text x="1010" y="850">GND → GND</text>
+  <path class="wire" d="M1350 750 V800"/>
+  <text x="1360" y="770">5V_LOGIQUE → VCC</text>
+  <path class="wire" d="M1400 750 V930"/>
+  <text x="1410" y="850">GND → GND</text>
+  <text x="800" y="960" text-anchor="middle">VCC des capteurs sur 5V_LOGIQUE et GND des capteurs sur GND commun</text>
+  <text x="800" y="990" text-anchor="middle">Broches analogiques utilisées exclusivement sur ADC1</text>
+  <text x="800" y="1020" text-anchor="middle">VCC et GND des ACS712 et PIR reliés aux rails 5V_LOGIQUE et GND</text>
+  <text x="800" y="1050" text-anchor="middle">Contacts NO des relais pour les 7 charges et voie 8 en réserve</text>
+</svg>
