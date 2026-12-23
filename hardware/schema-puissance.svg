@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1250" width="1800" height="1250">
+  <style>text{font-family:Arial,sans-serif;font-size:18px;fill:#000}.pos{stroke:#c00000;stroke-width:3;fill:none}.ret{stroke:#0000cc;stroke-width:2;stroke-dasharray:8 5;fill:none}.box{stroke:#000;stroke-width:2;fill:#fff}.title{font-size:26px;font-weight:bold}.label{font-size:20px;font-weight:bold}.postext{fill:#c00000}.rettext{fill:#0000cc}</style>
+  <rect x="0" y="0" width="1800" height="1250" fill="#ffffff"/>
+  <text x="900" y="45" text-anchor="middle" class="title">Schéma de puissance — Smart Energy Box 12 V</text>
+  <!-- Alimentation et bus -->
+  <rect x="50" y="500" width="220" height="100" class="box"/>
+  <text x="160" y="535" text-anchor="middle" class="label">ALIM-12V-5A</text>
+  <text x="160" y="575" text-anchor="middle">V+ / V-</text>
+  <path class="pos" d="M270 540 H350"/>
+  <text x="310" y="530" text-anchor="middle">V+ → 12V_PLUS</text>
+  <path class="ret" d="M50 560 H30 V1100 H1750 V1050"/>
+  <text x="900" y="1090" text-anchor="middle" class="rettext">V- → 12V_MINUS</text>
+  <path class="pos" d="M350 120 V1000"/>
+  <text x="350" y="110" text-anchor="middle" class="postext">12V_PLUS</text>
+  <path class="ret" d="M1750 120 V1050"/>
+  <text x="1750" y="110" text-anchor="middle" class="rettext">12V_MINUS</text>
+  <rect x="50" y="750" width="220" height="70" class="box"/>
+  <text x="160" y="790" text-anchor="middle">LM2596 — IN+ / IN-</text>
+  <path class="pos" d="M270 785 H350"/>
+  <path class="ret" d="M50 785 H30"/>
+  <rect x="50" y="900" width="220" height="70" class="box"/>
+  <text x="160" y="940" text-anchor="middle" font-size="16">CAP-TENSION-0-25V — IN+ / IN-</text>
+  <path class="pos" d="M270 935 H350"/>
+  <path class="ret" d="M50 935 H30"/>
+  <rect x="1100" y="150" width="250" height="900" class="box"/>
+  <text x="1225" y="180" text-anchor="middle" class="label">RELAIS-8-CANALS-5V</text>
+  <text x="1215" y="255" font-size="16">COM1 / NO1 — lampe pièce 1</text>
+  <text x="1215" y="375" font-size="16">COM4 / NO4 — ventilateur pièce 1</text>
+  <text x="1215" y="555" font-size="16">COM2 / NO2 — lampe pièce 2</text>
+  <text x="1215" y="675" font-size="16">COM5 / NO5 — ventilateur pièce 2</text>
+  <text x="1215" y="800" font-size="16">COM3 / NO3 — lampe pièce 3</text>
+  <text x="1215" y="880" font-size="16">COM6 / NO6 — ventilateur pièce 3</text>
+  <text x="1215" y="960" font-size="16">COM7 / NO7 — plaque pièce 3</text>
+  <text x="1225" y="1025" text-anchor="middle" font-size="16">IN8 / COM8 / NO8 — réserve non câblée</text>
+  <text x="510" y="180" class="label">Pièce 1 — lampe et ventilateur</text>
+  <rect x="520" y="220" width="220" height="70" class="box"/>
+  <text x="630" y="250" text-anchor="middle" font-size="16">LOT-FUSIBLES-BORNIERS</text>
+  <text x="630" y="275" text-anchor="middle" font-size="16">Entree piece 1 / Sortie piece 1 — 4 A</text>
+  <rect x="800" y="220" width="200" height="70" class="box"/>
+  <text x="900" y="250" text-anchor="middle" font-size="16">ACS712-20A — pièce 1</text>
+  <text x="900" y="275" text-anchor="middle">IP+1 / IP-1</text>
+  <rect x="1450" y="215" width="250" height="70" class="box"/>
+  <text x="1575" y="245" text-anchor="middle" font-size="16">LAMPE-12V-12-20W</text>
+  <text x="1575" y="270" text-anchor="middle" font-size="16">P1+ / P1- — pièce 1</text>
+  <rect x="1450" y="335" width="250" height="70" class="box"/>
+  <text x="1575" y="365" text-anchor="middle">VENTILATEUR-12V</text>
+  <text x="1575" y="390" text-anchor="middle" font-size="16">P1+ / P1- — pièce 1</text>
+  <path class="pos" d="M350 255 H520"/>
+  <path class="pos" d="M740 255 H800"/>
+  <path class="pos" d="M1000 255 H1040 V250 H1100"/>
+  <path class="pos" d="M1000 255 H1020 V370 H1100"/>
+  <path class="pos" d="M1350 250 H1450"/>
+  <path class="pos" d="M1350 370 H1450"/>
+  <path class="ret" d="M1700 250 H1750"/>
+  <path class="ret" d="M1700 370 H1750"/>
+  <text x="510" y="500" class="label">Pièce 2 — lampe et ventilateur</text>
+  <rect x="520" y="520" width="220" height="70" class="box"/>
+  <text x="630" y="550" text-anchor="middle" font-size="16">LOT-FUSIBLES-BORNIERS</text>
+  <text x="630" y="575" text-anchor="middle" font-size="16">Entree piece 2 / Sortie piece 2 — 4 A</text>
+  <rect x="800" y="520" width="200" height="70" class="box"/>
+  <text x="900" y="550" text-anchor="middle" font-size="16">ACS712-20A — pièce 2</text>
+  <text x="900" y="575" text-anchor="middle">IP+2 / IP-2</text>
+  <rect x="1450" y="515" width="250" height="70" class="box"/>
+  <text x="1575" y="545" text-anchor="middle" font-size="16">LAMPE-12V-12-20W</text>
+  <text x="1575" y="570" text-anchor="middle" font-size="16">P2+ / P2- — pièce 2</text>
+  <rect x="1450" y="635" width="250" height="70" class="box"/>
+  <text x="1575" y="665" text-anchor="middle">VENTILATEUR-12V</text>
+  <text x="1575" y="690" text-anchor="middle" font-size="16">P2+ / P2- — pièce 2</text>
+  <path class="pos" d="M350 555 H520"/>
+  <path class="pos" d="M740 555 H800"/>
+  <path class="pos" d="M1000 555 H1040 V550 H1100"/>
+  <path class="pos" d="M1000 555 H1020 V670 H1100"/>
+  <path class="pos" d="M1350 550 H1450"/>
+  <path class="pos" d="M1350 670 H1450"/>
+  <path class="ret" d="M1700 550 H1750"/>
+  <path class="ret" d="M1700 670 H1750"/>
+  <text x="510" y="720" class="label">Pièce 3 — lampe, ventilateur et plaque</text>
+  <rect x="520" y="740" width="220" height="70" class="box"/>
+  <text x="630" y="770" text-anchor="middle" font-size="16">LOT-FUSIBLES-BORNIERS</text>
+  <text x="630" y="795" text-anchor="middle" font-size="16">Entree piece 3 / Sortie piece 3 — 4 A</text>
+  <rect x="800" y="740" width="200" height="70" class="box"/>
+  <text x="900" y="770" text-anchor="middle" font-size="16">ACS712-20A — pièce 3</text>
+  <text x="900" y="795" text-anchor="middle">IP+3 / IP-3</text>
+  <rect x="1450" y="760" width="250" height="70" class="box"/>
+  <text x="1575" y="790" text-anchor="middle" font-size="16">LAMPE-12V-12-20W</text>
+  <text x="1575" y="815" text-anchor="middle" font-size="16">P3+ / P3- — pièce 3</text>
+  <rect x="1450" y="840" width="250" height="70" class="box"/>
+  <text x="1575" y="870" text-anchor="middle">VENTILATEUR-12V</text>
+  <text x="1575" y="895" text-anchor="middle" font-size="16">P3+ / P3- — pièce 3</text>
+  <rect x="1450" y="920" width="250" height="70" class="box"/>
+  <text x="1575" y="950" text-anchor="middle" font-size="16">PLAQUE-12V-50W-100C</text>
+  <text x="1575" y="975" text-anchor="middle" font-size="16">P+ / P- — pièce 3</text>
+  <path class="pos" d="M350 775 H520"/>
+  <path class="pos" d="M740 775 H800"/>
+  <path class="pos" d="M1000 775 H1040 V795 H1100"/>
+  <path class="pos" d="M1000 775 H1020 V875 H1100"/>
+  <path class="pos" d="M1000 775 H980 V955 H1100"/>
+  <path class="pos" d="M1350 795 H1450"/>
+  <path class="pos" d="M1350 875 H1450"/>
+  <path class="pos" d="M1350 955 H1450"/>
+  <path class="ret" d="M1700 795 H1750"/>
+  <path class="ret" d="M1700 875 H1750"/>
+  <path class="ret" d="M1700 955 H1750"/>
+  <!-- Notes de bas de schéma -->
+  <text x="900" y="1130" text-anchor="middle">Les contacts NO des relais sont utilisés pour les 7 charges.</text>
+  <text x="900" y="1160" text-anchor="middle">La plaque chauffante est raccordée après ACS712 pièce 3.</text>
+  <text x="900" y="1190" text-anchor="middle">La voie 8 du relais est en réserve, contacts non câblés.</text>
+</svg>
