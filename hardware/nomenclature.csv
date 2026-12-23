@@ -1,0 +1,15 @@
+reference;composant;quantite;prix_unitaire_fcfa;prix_total_fcfa;remarque
+ACS712-20A;Capteur de courant ACS712 version 20 A;3;1500;4500;Un capteur par pièce
+CAP-TENSION-0-25V;Capteur de tension continue 0-25 V;1;1000;1000;Mesure du bus commun 12 V
+HC-SR501;Capteur de mouvement PIR HC-SR501;3;1000;3000;Un capteur par pièce
+RELAIS-8-CANALS-5V;Module relais 8 canaux 5 V;1;4500;4500;Sept charges et une voie de réserve
+LAMPE-12V-12-20W;Lampes 12 V 12 à 20 W;3;;;Prix non renseigné et non compté
+VENTILATEUR-12V;Ventilateurs 12 V;3;;;Prix non renseigné et non compté
+PLAQUE-12V-50W-100C;Plaque chauffante 12 V 50 W 100 °C;1;2500;2500;Charge différable
+ESP32-DEVKIT;ESP32 DevKit;1;5000;5000;Contrôleur
+ALIM-12V-5A;Alimentation 12 V 5 A;1;;;Prix non renseigné et non compté
+LM2596;Convertisseur abaisseur 12 V vers 5 V LM2596;1;1500;1500;Alimentation logique des cartes 5 V
+LOT-FUSIBLES-BORNIERS;Fusibles 4 A porte-fusibles et borniers;1 lot;;;Fusible 4 A à 100 FCFA l’unité et reste du lot à préciser non compté
+LOT-FILS;Fils de section adaptée;1 lot;;;Prix non renseigné et non compté
+MAQUETTE-CARTON-OU-CONTREPLAQUE;Maquette carton ou contreplaqué;1;;;Récupération et non comptée
+TOTAL;;;;22000;Total des lignes chiffrées et lignes sans prix non comptées
