@@ -1,0 +1,120 @@
+/* Base mobile first. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.dashboard h1 {
+  font-size: 1.6rem;
+}
+
+.resume-global,
+.pieces,
+.charges,
+.alertes,
+.analytique,
+.reglages {
+  margin-bottom: 20px;
+}
+
+.resume-global {
+  padding: 12px;
+  border: 1px solid #444;
+  border-radius: 8px;
+}
+
+.pieces,
+.charges {
+  display: grid;
+  gap: 12px;
+}
+
+.pieces h2, .charges h2 { grid-column: 1 / -1; }
+
+.carte-piece,
+.carte-charge {
+  padding: 12px;
+  border: 1px solid #555;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.carte-piece h3,
+.carte-charge h3 {
+  margin-top: 0;
+}
+
+button {
+  min-height: 44px;
+  padding: 10px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: 1px solid #222;
+  border-radius: 6px;
+  background: #eee;
+  color: #111;
+}
+
+button:hover {
+  background: #ddd;
+}
+
+button:focus {
+  outline: 3px solid #0645ad;
+  outline-offset: 2px;
+}
+
+.delestage {
+  color: #a40000;
+  font-weight: bold;
+}
+
+.erreur {
+  color: #a40000;
+  font-weight: bold;
+}
+
+.message {
+  color: #006400;
+  font-weight: bold;
+}
+
+.reglages label {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.reglages input {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px;
+  font-size: 1rem;
+  border: 1px solid #555;
+  border-radius: 6px;
+}
+
+@media (min-width: 768px) {
+  .dashboard {
+    padding: 24px;
+  }
+  .pieces,
+  .charges {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .reglages form {
+    max-width: 480px;
+  }
+}
